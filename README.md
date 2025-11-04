@@ -9,7 +9,7 @@ Copy and paste the following, replacing REPO_URL with your repository URL if nee
 
 ```
 # Clone the repo
-git clone https://github.com/istvan-knab-sztaki/urology_ml.git
+git clone https://github.com/Bokorj/Urology.git
 # Go into the project folder
 cd urology_ml
 ```
